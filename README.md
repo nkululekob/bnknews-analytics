@@ -2,6 +2,9 @@
 
 An end-to-end data analytics case study analyzing content performance, editorial SEO completeness, and readership trends for **bnknews.co.za**, a South African online news publication.
 
+## Dashboard Overview
+![bnknews.co.za Content & Readership Dashboard](images/dashboard_overview.png)
+
 ## Business Questions
 1. **Editorial Performance:** Do *Editors' Pick* articles outperform standard stories within the same category?
 2. **Readership Momentum:** How do monthly views and unique viewers trend over time (MoM growth)?
