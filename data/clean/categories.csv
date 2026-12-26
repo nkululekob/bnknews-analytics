@@ -1,0 +1,7 @@
+id,name,slug,meta_title,meta_description,display_order
+2,Sports,sports,Breaking Sports News & Live Scores,"Your source for the latest sports headlines,game results,and expert analysis on football,cricket,and more.",40
+3,Business,business,Financial News & Market Analysis,"Get the latest updates on the stock market,economy,and business world,both locally and internationally.",50
+4,National,national,South African National News,"The lates news and headlines across South Africa,covering events and stories relevant to the nation.",10
+5,International,international,World News & Global Headlines,Breaking news from around the world.Get the latest headlines and stories from global events.,20
+6,Entertainment,entertainment,Celebrity News & Entertainment Updates,"The latest in entertainment,celebrity news,movie reviews,and music updates from South Africa and beyond.",60
+7,Politics,politics,South African Political News & Analysis,"In-depth coverage of South African politics,government decisions,and analysis of the political landscape.",30
